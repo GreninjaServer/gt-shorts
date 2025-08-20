@@ -1,0 +1,39 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment (if used locally)
+env/
+venv/
+*.env
+.env
+.env.example
+shorts-venv/
+yt-play-gt/
+# Editor and IDE config files
+.vscode/
+*.code-workspace
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Log files and temp directories
+*.log
+temp_downloads/
+*app-v65.py
+*claud-ai-0.py
+*cursor-short-yt.py
+*test-n.py
+*token.json
+*client_secret.json
+*user_stats.json
+
+# Local sensitive/config data
+old-local/
+data/
+
+# Database and local storage files (if any)
+*.db

@@ -1,0 +1,26 @@
+# requirements.txt
+# Dependencies for Shorts Downloader Pro v3.0 - August 2025
+
+# Core dependencies
+python-telegram-bot
+yt-dlp
+python-dotenv
+rich
+APScheduler
+nest_asyncio
+
+
+# Video processing
+ffmpeg-python
+
+# Async file/database
+aiofiles
+
+# Google Drive integration
+google-api-python-client
+google-auth-httplib2
+google-auth-oauthlib
+google-auth
+
+# Utilities
+humanize
